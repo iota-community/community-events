@@ -47,7 +47,7 @@
 7. Bridge IOTA L1(Move VM) <-> L2(EVM): [evm-bridge.iota.org](https://evm-bridge.iota.org/)
 8. Token Launchpad: [tokenlabs.network/forge](https://tokenlabs.network/forge)
 9. IOTA ORACLE: [IOTA Decentralized Oracle](https://iota-distributed-oracle.org/#/webview) usable in testnet for example on [oracle.iota.testnet.dlt.green](https://oracle.iota.testnet.dlt.green/)
-10. Liquid Staking: [swirlstake.com](https://swirlstake.com/)
+10. Liquid Staking: [swirlstake.com](https://swirlstake.com/); [idunnstaking.com](https://idunnstaking.com/)
 11. Staking Explorer: [dlt.green/de/services/staking-explorer](https://dlt.green/de/services/staking-explorer)
 12. First Game: [iotaflip.netlify.app](https://iotaflip.netlify.app/)
 13. Raffles or Giveaways: [iota-raffle.netlify.app](https://iota-raffle.netlify.app/); [Thread](https://x.com/teunvw5/status/1917567987273421140)
