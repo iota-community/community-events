@@ -94,7 +94,7 @@
 4. IOTA Luckyrooms: [Tweet](https://x.com/iotaluckyrooms/status/2063419132553383943) über [iotaluckyrooms.app/](https://iotaluckyrooms.app)
 5. IOTATO: [IOTATO tweetet](https://x.com/IOTATO_TAT/status/2061149393990930783?s=20) über [https://www.iotato.xyz/](https://www.iotato.xyz/)
 6. Tanglearena:[https://tanglearena.vercel.app/](https://tanglearena.vercel.app/)
-
+7. Creamies: [Creamis NFT Kiosk](https://cream.ovh/kiosk/); [play.cream.ovh](https://play.cream.ovh/)
 
 # Apps using IOTA Technology:
 1. Digital Identity: [auvo.io](https://www.auvo.io/)
