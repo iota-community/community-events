@@ -304,6 +304,7 @@
 - [2026-11-23](./stammtisch/2026-11-23/README.md)
 - [2026-11-30](./stammtisch/2026-11-30/README.md)
 - [2026-12-07](./stammtisch/2026-12-07/README.md)
+- [2026-12-14](./stammtisch/2026-12-14/README.md)
 
 
 
